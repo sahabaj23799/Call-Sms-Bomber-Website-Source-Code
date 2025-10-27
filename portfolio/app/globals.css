@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Extend fonts from next/font via CSS variables in layout */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
